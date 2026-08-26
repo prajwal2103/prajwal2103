@@ -1,6 +1,11 @@
+<!--Banner-->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Prajwal%20Jagtap&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer%20%7C%20Aspiring%20Data%20Scientist&descAlignY=55&descSize=18" alt="banner" />
+</p>
+
 <!--Header Name-->
 <h1 align="center">Hi 👋, I'm Prajwal Jagtap</h1>
-<h3 align="center">Data Scientist & AI Engineer | Fresher | Building with AI, ML & Data</h3>
+<h3 align="center">Data Scientist & AI Engineer | Aspiring Data Scientist | Building with AI, ML & Data</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prajwal2103&label=Profile%20views&color=770677&style=for-the-badge" alt="profile views" />
@@ -19,7 +24,7 @@
 
 ### 🚀 About Me
 
-I am a **Data Scientist** and **AI Engineer**, currently a **fresher** starting my career, with a strong passion for building intelligent systems, ML models, and AI-powered applications.
+I am a **Data Scientist** and **AI Engineer**, an **aspiring data scientist** building my career, with a strong passion for building intelligent systems, ML models, and AI-powered applications.
 
 - 🌱 Everyday is a learning opportunity — currently deepening my skills in Data Science and AI
 - 🤖 Passionate about **Machine Learning**, **Deep Learning**, **LLMs**, and **Agentic AI**
